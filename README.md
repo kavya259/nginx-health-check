@@ -1,10 +1,16 @@
 # Nginx Health Check
 
- A small Bash script to check whether nginx is running and whether localhost responds over HTTP.
+A small Bash script for basic nginx health validation in a Linux environment.
 
-## Usage 
+## What it checks
+
+- nginx service is running
+- localhost returns HTTP 200
+- nginx configuration syntax is valid
+
+## Usage
 
 ```bash
- chmod u+x nginx-check.sh
+chmod u+x nginx-check.sh
 ./nginx-check.sh
 ```
